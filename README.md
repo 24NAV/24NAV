@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+-I am currently trying to sharpen my skills in data analytics and finish the semester strongly and graduate
 <!--
 **24NAV/24NAV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
